@@ -1,0 +1,18 @@
+# Real data — never commit
+data/raw/
+*.xlsx
+!data/sample/base_diaria_SYNTHETIC.xlsx
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/secrets.toml
