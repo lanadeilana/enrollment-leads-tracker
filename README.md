@@ -1,4 +1,4 @@
-# 📈 Enrollment Leads Tracker
+# Enrollment Leads Tracker
 
 > **[Português](#português) · [English](#english)**
 
@@ -21,11 +21,11 @@ Higher-education enrollment campaigns run for ~75 days. Each day, a raw base fil
 
 | Feature | Description |
 |---|---|
-| 📈 Lead curves | Cumulative leads by course over the campaign period |
-| 🎯 Goal progress | Leads vs. target with color-coded status (on track / at risk / behind) |
-| 🔄 Pipeline breakdown | Stacked view by enrollment status (incomplete, confirmed, pending, etc.) |
-| ⚙️ Daily update script | CLI that reads the daily export and refreshes the tracking workbook |
-| 🔒 Synthetic data | Bundled demo data — no real student information ever committed |
+| Lead curves | Cumulative leads by course over the campaign period |
+| Goal progress | Leads vs. target with color-coded status (on track / at risk / behind) |
+| Pipeline breakdown | Stacked view by enrollment status (incomplete, confirmed, pending, etc.) |
+| Daily update script | CLI that reads the daily export and refreshes the tracking workbook |
+| Synthetic data | Bundled demo data — no real student information ever committed |
 
 ---
 
@@ -122,11 +122,11 @@ Campanhas de captação do vestibular têm duração de ~75 dias. Todos os dias,
 
 | Funcionalidade | Descrição |
 |---|---|
-| 📈 Curvas de leads | Leads acumulados por curso ao longo da campanha |
-| 🎯 Progresso de meta | Leads vs. meta com status por cor (no ritmo / em risco / abaixo) |
-| 🔄 Pipeline por status | Visão empilhada por status de inscrição |
-| ⚙️ Script de atualização | CLI que lê o export diário e atualiza a planilha de acompanhamento |
-| 🔒 Dados sintéticos | Demo sem nenhum dado real de candidato |
+| Curvas de leads | Leads acumulados por curso ao longo da campanha |
+| Progresso de meta | Leads vs. meta com status por cor (no ritmo / em risco / abaixo) |
+| Pipeline por status | Visão empilhada por status de inscrição |
+| Script de atualização | CLI que lê o export diário e atualiza a planilha de acompanhamento |
+| Dados sintéticos | Demo sem nenhum dado real de candidato |
 
 ---
 
