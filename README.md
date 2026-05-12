@@ -6,9 +6,9 @@
 
 ## English
 
-### What this is
+### What this?
 
-An interactive dashboard and automated pipeline for tracking daily enrollment funnel performance — from lead generation to confirmed enrollment — across multiple undergraduate programs.
+An interactive dashboard and automated pipeline for tracking daily enrollment funnel performance — from lead generation to confirmed enrollment, across multiple undergraduate programs.
 
 Built to replace a manual Excel update workflow with a Python pipeline and a Streamlit dashboard, reducing daily reporting time from ~30 minutes to a single command.
 
@@ -107,9 +107,9 @@ python pipeline/update_leads.py --dry-run
 
 ## Português
 
-### O que é isso
+### O que é?
 
-Um dashboard interativo e pipeline automatizado para acompanhamento diário do funil de captação — desde a geração de lead até a inscrição confirmada — em múltiplos cursos de graduação.
+Um dashboard interativo e pipeline automatizado para acompanhamento diário do funil de captação — desde a geração de lead até a inscrição confirmada, em múltiplos cursos de graduação.
 
 Construído para substituir um processo manual de atualização de Excel por um pipeline em Python e um dashboard em Streamlit, reduzindo o tempo de reporte diário de ~30 minutos para um único comando.
 
